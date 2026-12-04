@@ -14,7 +14,7 @@ def part2():
   datahash = defaultdict(int)
   for i in data:
     datahash[i] += 1
-  firstthree = [int(x) for x in (dict(sorted(datahash.items(), key=lambda item: item[1])[:3]))]
+  firstthree = [int(x) for x in (dict(sorted(datahash.items(), key=lambda item: item[1] )[:3]))]
   print(math.prod(firstthree))
 
 if __name__ == "__main__":
